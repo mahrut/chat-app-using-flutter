@@ -1,0 +1,6 @@
+[
+  { "email": "student@andinet.com", "password": "pass123", "role": "Student" },
+  { "email": "parent@andinet.com", "password": "pass123", "role": "Parent" },
+  { "email": "teacher@andinet.com", "password": "pass123", "role": "Teacher" },
+  { "email": "admin@andinet.com", "password": "pass123", "role": "Admin" }
+]

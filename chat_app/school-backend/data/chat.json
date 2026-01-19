@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Admin admin",
+    "message": "the meeting is tomorrow ",
+    "time": "just now",
+    "unread": 1,
+    "isActive": true,
+    "role": "Teacher",
+    "sender": "admin@andinet.com",
+    "receiver": "teacher@andinet.com"
+  },
+  {
+    "name": "Teacher teacher",
+    "message": "student please submit the assignment ",
+    "time": "just now",
+    "unread": 1,
+    "isActive": true,
+    "role": "Teacher",
+    "sender": "teacher@andinet.com",
+    "receiver": "teacher@andinet.com"
+  },
+  {
+    "name": "Parent parent",
+    "message": "ready for salary ",
+    "time": "just now",
+    "unread": 1,
+    "isActive": true,
+    "role": "Teacher",
+    "sender": "parent@andinet.com",
+    "receiver": "teacher@andinet.com"
+  },
+  {
+    "name": "Student student",
+    "message": "ready for test",
+    "time": "just now",
+    "unread": 1,
+    "isActive": true,
+    "role": "Teacher",
+    "sender": "student@andinet.com",
+    "receiver": "teacher@andinet.com"
+  },
+  {
+    "name": "Admin admin",
+    "message": "submit student result ",
+    "time": "just now",
+    "unread": 1,
+    "isActive": true,
+    "role": "Teacher",
+    "sender": "admin@andinet.com",
+    "receiver": "teacher@andinet.com"
+  },
+  {
+    "name": "Parent parent",
+    "message": "keep it up my girl ",
+    "time": "just now",
+    "unread": 1,
+    "isActive": true,
+    "role": "Student",
+    "sender": "parent@andinet.com",
+    "receiver": "student@andinet.com"
+  },
+  {
+    "name": "Admin admin",
+    "message": "meeting ",
+    "time": "just now",
+    "unread": 1,
+    "isActive": true,
+    "role": "Teacher",
+    "sender": "admin@andinet.com",
+    "receiver": "teacher@andinet.com"
+  }
+]

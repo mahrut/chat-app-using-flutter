@@ -1,0 +1,34 @@
+name: school_communication
+description: A Flutter app for school communication with role-based features.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.17.0 <3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.5      # For state management
+  http: ^1.2.0          # For making API calls to the backend
+  web_socket_channel: ^3.0.0  # For real-time chat (optional, can be used later)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0  # For linting and code quality
+
+flutter:
+  uses-material-design: true
+
+  # Define assets
+  assets:
+    - assets/icon.png
+    - assets/images/book_background.png
+
+  # Define fonts
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: fonts/Roboto-Regular.ttf
+        - asset: fonts/Roboto-Bold.ttf
+          weight: 700

@@ -1,0 +1,194 @@
+[
+  {
+    "id": 1748850749642.745,
+    "userId": "student@andinet.com",
+    "type": "Announcement",
+    "title": "New Announcement: meeting on June 5",
+    "timestamp": "2025-06-02T07:52:29.642Z",
+    "isRead": false
+  },
+  {
+    "id": 1748850749642.832,
+    "userId": "parent@andinet.com",
+    "type": "Announcement",
+    "title": "New Announcement: meeting on June 5",
+    "timestamp": "2025-06-02T07:52:29.642Z",
+    "isRead": false
+  },
+  {
+    "id": 1748850749642.701,
+    "userId": "teacher@andinet.com",
+    "type": "Announcement",
+    "title": "New Announcement: meeting on June 5",
+    "timestamp": "2025-06-02T07:52:29.642Z",
+    "isRead": false
+  },
+  {
+    "id": 1748850749642.9072,
+    "userId": "admin@andinet.com",
+    "type": "Announcement",
+    "title": "New Announcement: meeting on June 5",
+    "timestamp": "2025-06-02T07:52:29.642Z",
+    "isRead": false
+  },
+  {
+    "id": 1748850813849.7864,
+    "userId": "Teacher",
+    "type": "Message",
+    "title": "New Message from Admin admin",
+    "timestamp": "2025-06-02T07:53:33.849Z",
+    "isRead": false
+  },
+  {
+    "id": 1748851443281.776,
+    "userId": "Student",
+    "type": "Message",
+    "title": "New Message from Teacher teacher",
+    "timestamp": "2025-06-02T08:04:03.281Z",
+    "isRead": false
+  },
+  {
+    "id": 1748852038166.2368,
+    "userId": "Parent",
+    "type": "Message",
+    "title": "New Message from Student student",
+    "timestamp": "2025-06-02T08:13:58.166Z",
+    "isRead": false
+  },
+  {
+    "id": 1748865707027.5388,
+    "userId": "student@andinet.com",
+    "type": "Announcement",
+    "title": "New Announcement: school schedule update",
+    "timestamp": "2025-06-02T12:01:47.027Z",
+    "isRead": false
+  },
+  {
+    "id": 1748865707027.048,
+    "userId": "parent@andinet.com",
+    "type": "Announcement",
+    "title": "New Announcement: school schedule update",
+    "timestamp": "2025-06-02T12:01:47.027Z",
+    "isRead": false
+  },
+  {
+    "id": 1748865707027.6863,
+    "userId": "teacher@andinet.com",
+    "type": "Announcement",
+    "title": "New Announcement: school schedule update",
+    "timestamp": "2025-06-02T12:01:47.027Z",
+    "isRead": false
+  },
+  {
+    "id": 1748865707027.7317,
+    "userId": "admin@andinet.com",
+    "type": "Announcement",
+    "title": "New Announcement: school schedule update",
+    "timestamp": "2025-06-02T12:01:47.027Z",
+    "isRead": false
+  },
+  {
+    "id": 1748867127250.6665,
+    "userId": "teacher@andinet.com",
+    "type": "Message",
+    "title": "New Message from Admin admin",
+    "timestamp": "2025-06-02T12:25:27.250Z",
+    "isRead": false
+  },
+  {
+    "id": 1748867361313.4219,
+    "userId": "student@andinet.com",
+    "type": "Message",
+    "title": "New Message from Parent parent",
+    "timestamp": "2025-06-02T12:29:21.313Z",
+    "isRead": false
+  },
+  {
+    "id": 1748980509688.8276,
+    "userId": "student@andinet.com",
+    "type": "Announcement",
+    "title": "New Announcement: meeting at the hotel ",
+    "timestamp": "2025-06-03T19:55:09.688Z",
+    "isRead": false
+  },
+  {
+    "id": 1748980509688.519,
+    "userId": "parent@andinet.com",
+    "type": "Announcement",
+    "title": "New Announcement: meeting at the hotel ",
+    "timestamp": "2025-06-03T19:55:09.688Z",
+    "isRead": false
+  },
+  {
+    "id": 1748980509688.7517,
+    "userId": "teacher@andinet.com",
+    "type": "Announcement",
+    "title": "New Announcement: meeting at the hotel ",
+    "timestamp": "2025-06-03T19:55:09.688Z",
+    "isRead": false
+  },
+  {
+    "id": 1748980509688.0657,
+    "userId": "admin@andinet.com",
+    "type": "Announcement",
+    "title": "New Announcement: meeting at the hotel ",
+    "timestamp": "2025-06-03T19:55:09.688Z",
+    "isRead": false
+  },
+  {
+    "id": 1748983891104.1123,
+    "userId": "teacher@andinet.com",
+    "type": "Message",
+    "title": "New Message from Admin admin",
+    "timestamp": "2025-06-03T20:51:31.104Z",
+    "isRead": false
+  },
+  {
+    "id": 1748983961480.2349,
+    "userId": "teacher@andinet.com",
+    "type": "Message",
+    "title": "New Message from Teacher teacher",
+    "timestamp": "2025-06-03T20:52:41.480Z",
+    "isRead": false
+  },
+  {
+    "id": 1748984033322.3188,
+    "userId": "teacher@andinet.com",
+    "type": "Message",
+    "title": "New Message from Parent parent",
+    "timestamp": "2025-06-03T20:53:53.322Z",
+    "isRead": false
+  },
+  {
+    "id": 1748984077275.9526,
+    "userId": "teacher@andinet.com",
+    "type": "Message",
+    "title": "New Message from Student student",
+    "timestamp": "2025-06-03T20:54:37.275Z",
+    "isRead": false
+  },
+  {
+    "id": 1748984908454.1467,
+    "userId": "teacher@andinet.com",
+    "type": "Message",
+    "title": "New Message from Admin admin",
+    "timestamp": "2025-06-03T21:08:28.454Z",
+    "isRead": false
+  },
+  {
+    "id": 1748985027492.9946,
+    "userId": "student@andinet.com",
+    "type": "Message",
+    "title": "New Message from Parent parent",
+    "timestamp": "2025-06-03T21:10:27.492Z",
+    "isRead": false
+  },
+  {
+    "id": 1749017714361.9514,
+    "userId": "teacher@andinet.com",
+    "type": "Message",
+    "title": "New Message from Admin admin",
+    "timestamp": "2025-06-04T06:15:14.361Z",
+    "isRead": false
+  }
+]
